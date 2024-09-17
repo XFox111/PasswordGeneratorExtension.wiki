@@ -6,4 +6,4 @@ Welcome to the PasswordGeneratorExtension wiki! This section contains all necess
   - [Providing Feedback](https://github.com/XFox111/PasswordGeneratorExtension/wiki/Contribution-Guidelines#providing-feedback)
   - [Reporting Issues](https://github.com/XFox111/PasswordGeneratorExtension/wiki/Contribution-Guidelines#reporting-issues)
   - [Contributing to codebase](https://github.com/XFox111/PasswordGeneratorExtension/wiki/Contribution-Guidelines#contributing-to-codebase)
-- [Code style](https://github.com/XFox111/PasswordGeneratorExtension/wiki/Code-style) (🚧 WIP)
+- [Code style](https://github.com/XFox111/PasswordGeneratorExtension/wiki/Code-style)
